@@ -1,0 +1,4 @@
+django==4.2.29
+tensorflow_cpu==2.20.0
+opencv-python==4.13.0.92
+numpy==2.0.2
