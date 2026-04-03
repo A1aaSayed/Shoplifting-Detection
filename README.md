@@ -27,18 +27,6 @@ The system uses a **TimeDistributed** architecture to process video sequences:
 | **Optimizer** | Adam (Learning Rate: 1e-4) |
 | **Preprocessing** | RGB conversion & MobileNetV2 Scaling ([-1, 1]) |
 
-### 📁 Project Structure
-Shoplifting-Detection/
-├── detector/               # Django Application
-│   ├── ml_models/          # Saved .h5 Model files
-│   ├── utils.py            # Video processing & Sampling logic
-│   ├── views.py            # Inference & Web logic
-│   └── urls.py             # App routing
-├── media/                  # Storage for uploaded test videos
-├── templates/              # HTML Frontend (Upload & Result pages)
-├── manage.py               # Django Project manager
-└── requirements.txt        # Project dependencies
-
 ## ⚙️ Installation & Setup
 ### 1. Clone the Repository
 ``` bash
